@@ -1,0 +1,12 @@
+[package]
+name = "connection-pool-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Generic connection pool with health checks, idle timeout, and min/max connection management"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/connection-pool-rs"
+keywords = ["connection-pool", "pool", "database", "networking"]
+categories = ["algorithms", "network-programming", "web-programming"]
+readme = "README.md"
+
+[dependencies]
